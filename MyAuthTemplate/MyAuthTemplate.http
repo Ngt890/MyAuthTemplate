@@ -1,0 +1,6 @@
+@MyAuthTemplate_HostAddress = http://localhost:5151
+
+GET {{MyAuthTemplate_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
